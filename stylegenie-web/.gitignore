@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ####################################
 # Common
 ####################################
@@ -34,10 +35,16 @@ artifacts/
 # Node / React
 ####################################
 node_modules/
+=======
+# Logs
+logs
+*.log
+>>>>>>> 535914e6bedd05881214a575ce4acbb2135c901b
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+<<<<<<< HEAD
 build/
 dist/
 
@@ -67,3 +74,22 @@ out/
 ####################################
 .vscode/
 .history/
+=======
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+>>>>>>> 535914e6bedd05881214a575ce4acbb2135c901b
