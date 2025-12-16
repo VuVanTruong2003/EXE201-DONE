@@ -1,0 +1,69 @@
+####################################
+# Common
+####################################
+.env
+.env.*
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+####################################
+# Visual Studio / ASP.NET
+####################################
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+####################################
+# Rider / JetBrains
+####################################
+.idea/
+*.sln.iml
+
+####################################
+# Node / React
+####################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+build/
+dist/
+
+####################################
+# Android / Gradle
+####################################
+.gradle/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.dex
+*.class
+*.iml
+
+####################################
+# Android Studio
+####################################
+.idea/
+*.iml
+out/
+
+####################################
+# OS & Editors
+####################################
+.vscode/
+.history/
